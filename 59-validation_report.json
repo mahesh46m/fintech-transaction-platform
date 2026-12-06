@@ -1,0 +1,42 @@
+[
+  {
+    "check": "raw_row_count",
+    "value": 541909,
+    "detail": "rows landed from source extract"
+  },
+  {
+    "check": "exact_duplicate_lines_removed",
+    "value": 5270,
+    "detail": "identical invoice+product+qty+price+timestamp lines"
+  },
+  {
+    "check": "curated_row_count",
+    "value": 536639,
+    "detail": "rows after dedupe"
+  },
+  {
+    "check": "null_customer_id",
+    "value": 135037,
+    "detail": "rows with no customer id (kept: B2C guest checkouts are valid sales)"
+  },
+  {
+    "check": "cancellation_lines",
+    "value": 9251,
+    "detail": "invoice numbers prefixed with C (returns/cancellations)"
+  },
+  {
+    "check": "negative_quantity_non_cancellation",
+    "value": 1336,
+    "detail": "negative quantities without a C invoice - flagged anomalies"
+  },
+  {
+    "check": "nonpositive_unit_price",
+    "value": 2512,
+    "detail": "zero/negative prices (manual adjustments, damaged goods write-offs)"
+  },
+  {
+    "check": "null_description",
+    "value": 1454,
+    "detail": "lines with no product description"
+  }
+]

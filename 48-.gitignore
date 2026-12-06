@@ -1,0 +1,3 @@
+online_retail_raw.parquet
+__pycache__/
+*.pyc

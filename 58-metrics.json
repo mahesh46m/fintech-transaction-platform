@@ -1,0 +1,15 @@
+{
+  "source": "UCI Online Retail dataset (real UK online retailer transactions, 2010-2011)",
+  "raw_rows": 541909,
+  "curated_rows": 536639,
+  "sales_metrics": {
+    "orders": 19960,
+    "customers": 4338,
+    "products": 3922,
+    "countries": 38,
+    "revenue": 10641558.95,
+    "avg_line_amount": 20.2744,
+    "first_date": "2010-12-01",
+    "last_date": "2011-12-09"
+  }
+}
